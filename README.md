@@ -17,10 +17,9 @@ The architecture is split into three main experiences:
 2. **Hardware Kiosk Demo (`/farmer/grading-box`)**: A standalone, full-screen UI that simulates the touchscreen interface of the physical Grading Box hardware. It uses a 9-step wizard to simulate fingerprint scanning, sensor calibration, AI image analysis, and final grading.
 3. **Live Marketplace (Buyer Side)**: A dynamic marketplace where buyers browse IoT-verified listings. It features a simulated live bidding engine using local state and timeouts to mimic real competitor bids, dynamic pricing, and countdown timers.
 
-**State Management:** Since this is a static demo, all "backend" data (Farmers, Bids, Transactions, Kiosk Locations) is mocked in `src/data/seedData.ts` and managed globally using React Context (`AppContext`). 
-
 ## 🛠️ Technology Stack
 
+### 🖥️ Frontend (Client-Side)
 | Technology | Purpose | Why it was used |
 | :--- | :--- | :--- |
 | **React 19** | Core UI Library | For building a modular, component-driven user interface. |
@@ -32,6 +31,16 @@ The architecture is split into three main experiences:
 | **Leaflet & React-Leaflet** | Mapping | An open-source alternative to Google Maps used to display an interactive map of Grading Box locations. |
 | **Leaflet Routing Machine** | Routing & Navigation | Uses the OSRM backend to draw accurate driving routes and calculate distances from the farmer to the grading box. |
 | **Custom i18n Context** | Localization | Custom built React Context to handle real-time language switching (English, Hindi, Marathi) across the entire platform. |
+
+### ⚙️ Backend (Data Simulation & Logic)
+*Note: Because this project is built as a static demonstration prototype, there is no physical backend server (like Node.js or Python) or real database (like PostgreSQL). Instead, backend functionality is heavily simulated on the frontend.*
+
+| Technology/Method | Purpose | How it works in this project |
+| :--- | :--- | :--- |
+| **React Context API (`AppContext`)** | Global State / Database | Acts as the central "database" for the application, storing listings, user data, transactions, and hardware statuses in memory. |
+| **Static Seed Data (`seedData.ts`)** | Mock Database Records | Populates the application with highly realistic mock data (farmers, grading boxes, commodities, and bids) upon loading. |
+| **Simulated REST / WebSocket Delays** | Async Operations | Uses JavaScript `setTimeout` and asynchronous functions to perfectly mimic network latency, AI processing times, and live-socket competitor bids during auctions. |
+| **Browser LocalStorage** | Session Persistence | Stores light session data (like the selected Grading Box ID and current language preference) across page reloads. |
 
 ## 🚀 Running Locally
 
