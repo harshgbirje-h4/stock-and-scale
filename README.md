@@ -1,29 +1,30 @@
-# Welcome to your Lovable project
+# Stock & Scale (AgriBid)
 
-This project was built with [Lovable](https://lovable.dev).
+An AI & IoT-enabled agricultural marketplace platform designed to modernize and digitize farm-to-buyer trading.
 
-## Build with Lovable
+## Overview
+Stock & Scale bridges the gap between physical produce verification and digital trading, bringing transparency, speed, and fairness to agricultural supply chains. 
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Its core innovation is the **Automated Grading Box**—a physical hardware kiosk. Instead of relying on manual quality reviewers, a farmer visits a nearby grading box, authenticates securely, and places a produce sample inside. The box uses simulated IoT sensors (moisture, weight, scale) and AI camera analysis to instantly generate a verified, tamper-proof **Quality Report (Grade A/B/C)**.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+Once graded, the produce is immediately published to a live digital marketplace where registered buyers and mills can view the verified IoT reports and purchase the lot via **Live Auctions, Fixed Price, or Direct Negotiation**.
 
-## Development
+## Features
+- 📍 **Interactive Map:** Find nearby grading boxes with real-time routing.
+- 📦 **Hardware Kiosk Demo:** Simulated full-screen hardware interface for produce grading using AI & IoT.
+- 📈 **Live Marketplace:** Real-time mock bidding and purchasing.
+- 🌐 **Multilingual Support:** Fully translated UI for regional accessibility.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Running Locally
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+1. Install dependencies:
+```bash
+npm install
+```
+
+2. Start the development server:
+```bash
 npm run dev
 ```
 
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+3. Open the provided local URL (usually `http://localhost:8081` or `http://localhost:5173`) in your browser.
